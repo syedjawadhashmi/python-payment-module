@@ -9,8 +9,11 @@ venv/
 env/
 
 # Environment
+.env
+.env.*
 
 # IDE
+.vscode/
 .idea/
 *.swp
 *.swo
@@ -27,4 +30,3 @@ frontend/out/
 # Logs
 *.log
 config.bat
-node_modules
